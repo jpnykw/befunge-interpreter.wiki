@@ -7,7 +7,7 @@ https://github.com/jpnykw/befunge-interpreter/blob/master/designs/overview.pu
 
 今回はwasm甩インタプリタを提供するためI/Oは考慮しない.  
 
-・コンパイラではなくインタプリタ形式である
+・コンパイラではなくインタプリタ形式である  
 ・ソースコードは文字列で入力されVector/Iteratorに分解される  
 ・stackからのO処理は随時行う  
 ・stackは最終的に返却される  
