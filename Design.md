@@ -13,6 +13,11 @@ https://github.com/jpnykw/befunge-interpreter/blob/master/designs/overview.pu
 ・stackは最終的に返却される  
 
 # コーディング規約
-
 ・命名規則はコンパイラに従いsnake_caseを用いる（全て小文字）  
 ・関数には副作用をもたせてはいけない  
+・インデントはタブは使わずスペース2つ分  
+
+# コミットメッセージ規約
+・小文字で始める  
+・過去形を用いない  
+　(ex. addedではなくadd, fixedではなくfix)
